@@ -39,7 +39,7 @@ Aplicación móvil para gestionar la compra semanal.
 
 **Desarrollador en [ITP Apps](https://itpapps.com/)** · marzo de 2023 – actualidad
 
-Trabajo en la solución de Transporte de un ERP modular para empresas, que también cubre áreas como producción, contabilidad, inventarios y talento humano.
+Trabajo en la solución de Transporte de un ERP modular. Cubre la operación de empresas de transporte y logística: despachos y rutas, control de flota y conductores, mantenimiento, combustible, liquidación de servicios y documentos exigidos por la normativa colombiana (RNDC y FUEC).
 
 - Migré funcionalidades completas de PHP 5 a PHP 8 y de un monolito a una arquitectura MVC, con mejoras de seguridad y cambio de librerías.
 - Desarrollo funcionalidades nuevas e integro el sistema con servicios externos mediante APIs REST.

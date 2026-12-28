@@ -39,7 +39,7 @@ Mobile app for managing the weekly grocery shop.
 
 **Developer at [ITP Apps](https://itpapps.com/)** · March 2023 – present
 
-I work on the Transport solution of a modular ERP for companies, which also covers areas such as production, accounting, inventory and human resources.
+I work on the Transport solution of a modular ERP. It covers the operations of transport and logistics companies: dispatch and routes, fleet and driver management, maintenance, fuel, service settlement and the documents required by Colombian regulations (RNDC and FUEC).
 
 - Migrated complete features from PHP 5 to PHP 8 and from a monolith to an MVC architecture, improving security and replacing libraries.
 - Build new features and integrate the system with external services through REST APIs.
