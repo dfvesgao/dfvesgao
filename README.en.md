@@ -52,8 +52,8 @@ I work on the Transport solution of a modular ERP. It covers the operations of t
 
 | | |
 |---|---|
-| **Languages** | PHP, JavaScript, TypeScript, Python, HTML, CSS |
+| **Languages** | PHP, JavaScript, TypeScript, HTML, CSS |
 | **Frontend** | Angular, Astro, Bootstrap, jQuery |
-| **Backend** | REST APIs, Node.js, Django, FastAPI, Firebase, Stripe |
-| **Databases** | MySQL, PostgreSQL, Firestore, SQLite |
-| **Tools** | Git, Linux, Docker |
+| **Backend** | REST APIs, Node.js, Firebase, Stripe |
+| **Databases** | MySQL, Firestore |
+| **Tools** | Git, Linux |
