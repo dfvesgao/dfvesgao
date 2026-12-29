@@ -6,6 +6,20 @@
 
 ## Proyectos
 
+### Propios
+
+**[MenuTask: lista de compras y menú de la semana](https://github.com/dfvesgao/menutask)** · 2026
+
+App para Android que reemplaza el tablero de la casa. Le tomas una foto, un modelo de IA lee la letra y la app arma la lista por tienda y el menú de la semana.
+
+- Lectura de la foto con Gemini, con revisión antes de guardar y un modelo de respaldo si el principal falla o tarda.
+- Dictado por voz, historial, estadísticas y sugerencias según lo que sueles comprar.
+- Guarda los datos en el teléfono y no necesita servidor. Tiene pruebas de lógica, base de datos y pantallas.
+
+<img src="https://raw.githubusercontent.com/dfvesgao/menutask/main/docs/screenshots/demo.gif" alt="MenuTask: marcar productos, ver el menú y abrir las estadísticas" width="240">
+
+`React Native` `Expo` `TypeScript` `SQLite` `Gemini API` `Jest`
+
 ### Universitarios
 
 **[AirTracker: geovisor de calidad del aire para el IDEAM](https://github.com/airtrackertpi/airtracker)** · 2026 · proyecto en equipo
@@ -28,12 +42,6 @@ Analiza la grabación de una llamada y calcula el riesgo de que la voz sea sint�
 - Evaluación con hablantes que el modelo no vio: tasa de error igual (EER) de 8,0 %, frente a 41,3 % de la línea base.
 
 `Python` `FastAPI` `SQLite` `Docker` `pytest`
-
-### Propios
-
-**MenuTask** · en desarrollo
-
-Aplicación móvil para gestionar la compra semanal.
 
 ## Experiencia
 

@@ -6,6 +6,20 @@
 
 ## Projects
 
+### Personal
+
+**[MenuTask: shopping list and weekly menu](https://github.com/dfvesgao/menutask)** · 2026
+
+Android app that replaces the family whiteboard. You take a photo of it, an AI model reads the handwriting, and the app builds the shopping list by store and the menu for the week.
+
+- Reads the photo with Gemini, with a review step before saving and a fallback model if the main one fails or is slow.
+- Voice entry, history, statistics and suggestions based on what you usually buy.
+- Stores data on the phone and needs no server. Includes logic, database and screen tests.
+
+<img src="https://raw.githubusercontent.com/dfvesgao/menutask/main/docs/screenshots/demo.gif" alt="MenuTask: checking off items, viewing the menu and opening the statistics" width="240">
+
+`React Native` `Expo` `TypeScript` `SQLite` `Gemini API` `Jest`
+
 ### University
 
 **[AirTracker: air quality map viewer for IDEAM](https://github.com/airtrackertpi/airtracker)** · 2026 · team project
@@ -28,12 +42,6 @@ Analyzes a call recording and estimates the risk that the voice is synthetic. I 
 - Evaluated on speakers the model had not seen: 8.0% equal error rate (EER), against 41.3% for the baseline.
 
 `Python` `FastAPI` `SQLite` `Docker` `pytest`
-
-### Personal
-
-**MenuTask** · in development
-
-Mobile app for managing the weekly grocery shop.
 
 ## Experience
 
